@@ -146,3 +146,20 @@ section.visible {
   opacity: 1;
   transform: none;
 }
+
+.resume-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  background-color: #f2b134;
+  color: #0f1115;
+  text-decoration: none;
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.resume-btn:hover {
+  background-color: #d99a1f;
+}
